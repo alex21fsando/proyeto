@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>====INICIO====</title>
+    <link rel="stylesheet" href="diseño.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <img src="img/bg.png" class="bg">
+
+        <div class="menu container">
+            <a href="#" class="logo"></a>
+            <input type="checkbox" id="menu">
+            <label for="menu">
+                <img src="img/menu.png" class="menu-icono">
+            </label>
+
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#">INICIO</a></li>
+                    <li><a href="#productos">PRODUCTOS</a></li>
+                    <li><a href="#contacto">CONTACTO</a></li>
+                </ul>
+            </nav>
+
+            <div>
+                <ul>
+                    <li class="submenu">
+                        <img src="img/car.svg" id="img-carrito" alt="carrito">
+                        <div id="carrito">
+                            <table id="lista-carrito">
+                                <thead>
+                                    <tr>
+                                        <th>Imagen</th>
+                                        <th>Nombre</th>
+                                        <th>Precio</th>
+                                        <th></th>
+                                    </tr>
+                                </thead>
+                                <tbody></tbody>
+                            </table>
+                            <a href="#" id="vaciar-carrito" class="btn-3">Vaciar carrito</a>
+                            <a href="#" id="pagar-carrito" class="btn-3">Pagar</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="header-content container">
+            <div class="header-txt">
+                <h1><span>Bienvenido</span> a TechCore Store</h1>
+                <p>
+                    Tu nuevo destino confiable para encontrar las mejores partes y componentes para computadoras y
+                    laptops.
+                    Aquí encontrarás todo lo necesario para armar, mejorar o reparar tu equipo: procesadores, memorias
+                    RAM,
+                    tarjetas gráficas, almacenamiento, periféricos y más.
+                </p>
+                <p>🔹 Laptops de alto rendimiento: Equipadas con procesadores de última generación, pantallas Full HD y
+                    baterías de larga duración.</p>
+                <p>🔹 Computadoras de escritorio (PC): Desde equipos básicos hasta PCs gamer potentes.</p>
+                <p>🔹 Accesorios esenciales: Teclados mecánicos, mouse, monitores, audífonos y más.</p>
+
+            </div>
+
+            <div class="header-img">
+                <img src="img/pl-1.png" alt="">
+            </div>
+        </div>
+
+    </header>
+
+    <section class="breakfast container">
+        <h2>Productos</h2>
+        <p>Horario 9am - 8pm</p>
+
+        <div class="breakfast-content">
+            <div class="breakfast-1">
+                <img src="img/monitor.jpg" alt="">
+                <h3>MONITORES</h3>
+            </div>
+
+            <div class="breakfast-1">
+                <img src="img/pc.jpg" alt="">
+                <h3>PC</h3>
+            </div>
+
+            <div class="breakfast-1">
+                <img src="img/laptops.jpg" alt="">
+                <h3>LAPTOPS</h3>
+            </div>
+
+            <div class="breakfast-1">
+                <img src="img/mas.jpg" alt="">
+                <h3>Y MAS</h3>
+            </div>
+        </div>
+    </section>
+
+    <section class="info">
+        <img src="img/bg-2.png" class="bg-2">
+
+        <div class="info-content container">
+
+            <div class="info-img">
+                <img src="img/breakfast.png" alt="">
+            </div>
+
+            <div class="info-txt">
+                <h2>La mejor calidad en productos</h2>
+                <p>
+                    En nuestra tienda encontrarás la mejor calidad en productos, cuidadosamente seleccionados para
+                    ofrecerte una experiencia tecnológica superior. Cada computadora, laptop y accesorio ha sido
+                    evaluado
+                    para garantizar potencia, durabilidad y satisfacción total.
+                </p>
+                <p>
+                    Nuestro compromiso con la excelencia se refleja en cada detalle. Desde las marcas más reconocidas
+                    hasta los modelos más innovadores, nos aseguramos de que cada producto cumpla con los más altos
+                    estándares de rendimiento. Queremos que tu inversión en tecnología se traduzca en eficiencia y
+                    confianza día tras día.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <main class="products container" id="productos">
+
+        <h2>Productos</h2>
+
+        <div class="box-container" id="lista-1">
+
+            <!-- Laptops -->
+            <div class="box">
+                <img src="img/Razer Blade 16.jpg">
+                <div class="product-txt">
+                    <h3>Razer Blade 16</h3>
+                    <p>Laptop gamer premium con procesador y GPU de alta gama.</p>
+                    <p class="precio">Bs 19.600</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="1">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Asus ROG Zephyrus G14.jpg">
+                <div class="product-txt">
+                    <h3>Asus ROG Zephyrus G14</h3>
+                    <p>Laptop portátil con gran rendimiento y GPU RTX.</p>
+                    <p class="precio">Bs 14.574</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="2">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Lenovo Legion Pro 7i.jpg">
+                <div class="product-txt">
+                    <h3>Lenovo Legion Pro 7i</h3>
+                    <p>Gran potencia: i9 + RTX 4080, ideal para trabajos exigentes.</p>
+                    <p class="precio">Bs 25.229</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="3">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Acer Nitro V 15.jpg">
+                <div class="product-txt">
+                    <h3>Acer Nitro V 15</h3>
+                    <p>Opción económica con buen rendimiento para 1080p.</p>
+                    <p class="precio">Bs 10.808</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="4">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <!-- PCs -->
+            <div class="box">
+                <img src="img/HP Victus 15L Gaming Desktop.jpg">
+                <div class="product-txt">
+                    <h3>HP Victus 15L Gaming Desktop</h3>
+                    <p>PC gamer equilibrada con Ryzen y buena GPU.</p>
+                    <p class="precio">Bs 6.900</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="5">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Acer Predator Orion 3000.jpg">
+                <div class="product-txt">
+                    <h3>Acer Predator Orion 3000</h3>
+                    <p>PC gamer potente con excelente refrigeración.</p>
+                    <p class="precio">Bs 14.000</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="6">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/MSI MAG Infinite S3.jpg">
+                <div class="product-txt">
+                    <h3>MSI MAG Infinite S3</h3>
+                    <p>PC con i5 y GPU equilibrada perfecta para gaming competitivo.</p>
+                    <p class="precio">Bs 12.750</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="7">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Lenovo Legion T5.jpg">
+                <div class="product-txt">
+                    <h3>Lenovo Legion T5</h3>
+                    <p>PC robusta actualizable y con buena ventilación.</p>
+                    <p class="precio">Bs 11.500</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="8">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <!-- Periféricos -->
+            <div class="box">
+                <img src="img/Razer Basilisk V3 Pro.jpg">
+                <div class="product-txt">
+                    <h3>Razer Basilisk V3 Pro</h3>
+                    <p>Mouse gamer 35K DPI con RGB y conectividad avanzada.</p>
+                    <p class="precio">Bs 910</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="9">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Epomaker SK61.jpg">
+                <div class="product-txt">
+                    <h3>Epomaker SK61</h3>
+                    <p>Teclado mecánico compacto RGB con switches ópticos.</p>
+                    <p class="precio">Bs 500</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="10">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Acer Nitro VG271U M3.jpg">
+                <div class="product-txt">
+                    <h3>Acer Nitro VG271U M3</h3>
+                    <p>Monitor WQHD 180Hz ideal para gaming fluido.</p>
+                    <p class="precio">Bs 1.425</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="11">Agregar al carrito</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="img/Secretlab Titan Evo.jpg">
+                <div class="product-txt">
+                    <h3>Secretlab Titan Evo</h3>
+                    <p>Silla gamer premium con ergonomía superior.</p>
+                    <p class="precio">Bs 2.500</p>
+                    <a href="#" class="agregar-carrito btn-3" data-id="12">Agregar al carrito</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="btn-2" id="load-more">Cargar más</div>
+    </main>
+
+
+    <footer class="footer" id="contacto">
+
+        <div class="footer-content container">
+
+            <div class="link">
+                <h3>descripciones de cada componentes</h3>
+                <ul>
+                    <li><a
+                            href="https://www.intel.la/content/www/xl/es/gaming/resources/how-to-pick-the-best-gaming-laptop.html">Laptops</a>
+                    </li>
+                    <li><a href="https://www.intel.la/content/www/xl/es/gaming/resources/how-to-build-a-gaming-pc.html">PCs
+                            y Armados</a></li>
+                    <li><a
+                            href="https://www.samsung.com/mx/monitors/monitor-buying-guide/how-to-select-for-gaming/?srsltid=AfmBOorj4a8oiA64eWVlty8-zeGvC-9xSIZd5Upaee5roHZmbSLn73W8">Monitores</a>
+                    </li>
+                    <li><a href="https://ergo2play.com/blogs/blog-gamer/perifericos-gamers">Periféricos</a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3>Soporte</h3>
+                <ul>
+                    <li><a href="#">INICIO</a></li>
+                    <li><a href="#productos">productos</a></li>
+                    <li><a href="#"></a></li>
+                    <li><a href="#"></a></li>
+                </ul>
+            </div>
+
+            <div class="link">
+                <h3> ¡¡¡gracias por su visita!!!</h3>
+                <div class="descarga">
+                    <img src="img/store1.png" alt="">
+                    <img src="img/store2.png" alt="">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FORMULARIO DE RECLAMOS -->
+        <div class="link">
+            <form class="form-reclamo" id="formReclamo">
+                <label>Nombre</label>
+                <input type="text" name="name" required>
+
+                <label>Email</label>
+                <input type="email" name="email" required>
+
+                <label>Mensaje</label>
+                <textarea name="message" rows="4" required></textarea>
+
+                <button type="submit">Enviar Reclamo</button>
+            </form>
+        </div>
+
+    </footer>
+
+    <script src="desarollo.js" defer></script>
+</body>
+
+</html>
